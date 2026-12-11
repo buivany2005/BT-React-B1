@@ -1,0 +1,33 @@
+@font-face {
+  font-family: Metropolis;
+  src: url("https://startbootstrap.com/assets/fonts/metropolis/Metropolis-Regular.otf")
+    format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Metropolis;
+  src: url("https://startbootstrap.com/assets/fonts/metropolis/Metropolis-Bold.otf")
+    format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Metropolis, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.layout-container {
+  width: min(1297px, calc(100% - 16px));
+  margin-left: max(8px, calc((100% - 1303px) / 2));
+  margin-right: auto;
+}
